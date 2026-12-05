@@ -574,7 +574,7 @@
       "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "authors": [
         "Andy Zeyi Liu",
-        "Hoaran Sun",
+        "Haoran Sun",
         "Yagiz Devre",
         "Lukas Kuhn",
         "Michael Li"
@@ -594,5 +594,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-04T11:09:40.669260+00:00"
+  "generated_at": "2026-12-05T03:43:35.596532+00:00"
 }
