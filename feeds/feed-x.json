@@ -14,49 +14,13 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2126809596438397006",
-          "text": "Loved seeing all the positive feedback on Gemini 4 Neon this week. For builders and business owners who tried Neon but are still sticking with Opus: what's the #1 thing missing that's keeping you from switching? Don't hold back.",
-          "created_at": "2026-11-28T22:44:56+00:00",
-          "like_count": 8367,
-          "retweet_count": 184,
-          "reply_count": 2106,
-          "url": "https://x.com/melvinjohnsonp/status/2126809596438397006"
-        },
-        {
-          "id": "2126728872771072094",
-          "text": "we are in a stupid phase where companies are trying too hard to keep you safe when using agents\n\nfor example the official gmail mcp does not expose a tool to send email, only create drafts\n\nit is not their job to figure this out for me",
-          "created_at": "2026-11-28T17:24:10+00:00",
-          "like_count": 2734,
-          "retweet_count": 77,
-          "reply_count": 229,
-          "url": "https://x.com/thdxr/status/2126728872771072094"
-        },
-        {
-          "id": "2126735062469370191",
-          "text": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
-          "created_at": "2026-11-28T17:48:46+00:00",
-          "like_count": 921,
-          "retweet_count": 54,
-          "reply_count": 279,
-          "url": "https://x.com/simonw/status/2126735062469370191"
-        },
-        {
-          "id": "2126643285443919993",
-          "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx",
-          "created_at": "2026-11-28T11:44:05+00:00",
-          "like_count": 226,
-          "retweet_count": 10,
-          "reply_count": 198,
-          "url": "https://x.com/swyx/status/2126643285443919993"
-        },
-        {
-          "id": "2126892227586863557",
-          "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
-          "created_at": "2026-11-29T04:13:17+00:00",
-          "like_count": 118,
-          "retweet_count": 6,
-          "reply_count": 156,
-          "url": "https://x.com/swyx/status/2126892227586863557"
+          "id": "2129719320594812968",
+          "text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+          "created_at": "2026-12-06T23:27:08+00:00",
+          "like_count": 77,
+          "retweet_count": 3,
+          "reply_count": 72,
+          "url": "https://x.com/swyx/status/2129719320594812968"
         }
       ]
     },
@@ -86,7 +50,17 @@
       "name": "Sam Altman",
       "domain": "ai",
       "tier": "exec",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2129286759980941733",
+          "text": "Very much appreciate this from Anthropic!",
+          "created_at": "2026-12-05T18:48:18+00:00",
+          "like_count": 15366,
+          "retweet_count": 561,
+          "reply_count": 638,
+          "url": "https://x.com/sama/status/2129286759980941733"
+        }
+      ]
     },
     {
       "handle": "DarioAmodei",
@@ -100,53 +74,7 @@
       "name": "Demis Hassabis (Google DeepMind)",
       "domain": "ai",
       "tier": "exec",
-      "tweets": [
-        {
-          "id": "2126787897961648383",
-          "text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
-          "created_at": "2026-11-28T21:18:43+00:00",
-          "like_count": 30963,
-          "retweet_count": 2159,
-          "reply_count": 2815,
-          "url": "https://x.com/elonmusk/status/2126787897961648383"
-        },
-        {
-          "id": "2126802664591958209",
-          "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.",
-          "created_at": "2026-11-28T22:17:23+00:00",
-          "like_count": 4796,
-          "retweet_count": 202,
-          "reply_count": 340,
-          "url": "https://x.com/demishassabis/status/2126802664591958209"
-        },
-        {
-          "id": "2126776926606131382",
-          "text": "@demishassabis The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
-          "created_at": "2026-11-28T20:35:07+00:00",
-          "like_count": 2680,
-          "retweet_count": 127,
-          "reply_count": 180,
-          "url": "https://x.com/elonmusk/status/2126776926606131382"
-        },
-        {
-          "id": "2127063986550034473",
-          "text": "Update on this:\n\nThis account has since been unbanned and I am back in action. \n\nI did not expect so many people to see this. And as such context is required. \n\nOver the past few weeks I've been in contact with folks at deepmind about different model and product related things. They have genuinely been extremely receptive about feedback. As such, I greatly respect @OfficialLoganK and the team as a whole. They've all been extremely helpful.\n\nI also think the narrative of this needs to be set a bit more straight. \n\nGoogle is well aware that much of our livelihoods depend on them. They do not take that lightly and I know this type of experience is not at all what they desire. \n\nThe root issue behind this seemed to be a combo of a few things.\nI didn't use the account for a while. \nOn top of that, I activated a gift which was a trial period. \nThe combination of these two things tripped a few fraud signals and understandably disabled the account. \n\nTo be clear, this was not directly related to my usage of the Antigravity products. Using antigravity with your google account is perfectly safe. \n\nThank you @_mohansolo for the help here! \n\nI also know that large steps are being made towards product experience across the board. \n\nI hold no ill intents or feelings towards the deepmind or agy teams, i have a great deal of respect for all of them, and I am excited to continue using these models. \n\nI also hope my raising of this issue can solve the problem for other folks who might not have been as fortunate to have a prior connection.",
-          "created_at": "2026-11-29T15:35:47+00:00",
-          "like_count": 2391,
-          "retweet_count": 183,
-          "reply_count": 263,
-          "url": "https://x.com/itsnoahd/status/2127063986550034473"
-        },
-        {
-          "id": "2126801707661160914",
-          "text": "@elonmusk Yes a 'hall monitor' AI would be very useful in the mix to help keep an eye on an AI/SI swarm and to ensure it stays on track.",
-          "created_at": "2026-11-28T22:13:35+00:00",
-          "like_count": 1616,
-          "retweet_count": 24,
-          "reply_count": 69,
-          "url": "https://x.com/demishassabis/status/2126801707661160914"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "jietang",
@@ -162,22 +90,13 @@
       "tier": "infra",
       "tweets": [
         {
-          "id": "2126723447929618586",
-          "text": "Sharing code gives more people a chance to spot problems and fix them.\n\n@RedHat’s Chris Wright explains why transparency matters for AI security.\n\nCatch the NVIDIA AI Podcast: https://t.co/cDZq5bDqvI https://t.co/fdeZnXfDjM",
-          "created_at": "2026-11-28T17:02:37+00:00",
-          "like_count": 268,
-          "retweet_count": 42,
-          "reply_count": 75,
-          "url": "https://x.com/nvidia/status/2126723447929618586"
-        },
-        {
-          "id": "2127156968091525286",
-          "text": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.\n\n#NVIDIAGTC DC starts on Tuesday. Who's ready? 🙌 https://t.co/voFiydb5JM",
-          "created_at": "2026-11-29T21:45:16+00:00",
-          "like_count": 160,
-          "retweet_count": 20,
-          "reply_count": 44,
-          "url": "https://x.com/nvidia/status/2127156968091525286"
+          "id": "2129245725938643287",
+          "text": "We gave ourselves one hour to explore NVIDIA GTC in D.C.\n\nHere’s how that went. 🤖☕ https://t.co/opkGFx0Hg5",
+          "created_at": "2026-12-05T16:05:15+00:00",
+          "like_count": 252,
+          "retweet_count": 34,
+          "reply_count": 114,
+          "url": "https://x.com/nvidia/status/2129245725938643287"
         }
       ]
     },
@@ -223,22 +142,49 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2127185069630713936",
-          "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
-          "created_at": "2026-11-29T23:36:56+00:00",
-          "like_count": 461,
-          "retweet_count": 32,
-          "reply_count": 60,
-          "url": "https://x.com/rauchg/status/2127185069630713936"
+          "id": "2129643931940147708",
+          "text": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+          "created_at": "2026-12-06T18:27:34+00:00",
+          "like_count": 3334,
+          "retweet_count": 236,
+          "reply_count": 337,
+          "url": "https://x.com/rauchg/status/2129643931940147708"
         },
         {
-          "id": "2127113548346335664",
-          "text": "@tanimpathan @vercel We work very hard with our agents to make sure we're not just the best, but the standard!",
-          "created_at": "2026-11-29T18:52:44+00:00",
-          "like_count": 54,
+          "id": "2129347953827668189",
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "created_at": "2026-12-05T22:51:28+00:00",
+          "like_count": 1910,
+          "retweet_count": 34,
+          "reply_count": 139,
+          "url": "https://x.com/rauchg/status/2129347953827668189"
+        },
+        {
+          "id": "2129406860239520128",
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "created_at": "2026-12-06T02:45:32+00:00",
+          "like_count": 478,
+          "retweet_count": 14,
+          "reply_count": 148,
+          "url": "https://x.com/rauchg/status/2129406860239520128"
+        },
+        {
+          "id": "2129681590657888542",
+          "text": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
+          "created_at": "2026-12-06T20:57:13+00:00",
+          "like_count": 350,
+          "retweet_count": 12,
+          "reply_count": 97,
+          "url": "https://x.com/rauchg/status/2129681590657888542"
+        },
+        {
+          "id": "2129346640561725879",
+          "text": "@steipete Possible != fast/safe/auditable\n\nModels need to also get better at making themselves more efficient (which will happen)",
+          "created_at": "2026-12-05T22:46:15+00:00",
+          "like_count": 104,
           "retweet_count": 0,
-          "reply_count": 1,
-          "url": "https://x.com/rauchg/status/2127113548346335664"
+          "reply_count": 5,
+          "url": "https://x.com/rauchg/status/2129346640561725879"
         }
       ]
     },
@@ -249,49 +195,13 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2126732153560170710",
-          "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd",
-          "created_at": "2026-11-28T17:37:12+00:00",
-          "like_count": 7314,
-          "retweet_count": 800,
-          "reply_count": 307,
-          "url": "https://x.com/amasad/status/2126732153560170710"
-        },
-        {
-          "id": "2127126504438214988",
-          "text": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
-          "created_at": "2026-11-29T19:44:13+00:00",
-          "like_count": 600,
-          "retweet_count": 73,
-          "reply_count": 119,
-          "url": "https://x.com/amasad/status/2127126504438214988"
-        },
-        {
-          "id": "2127153352861462795",
-          "text": "John Menadue has a revealing exchange with Anthropic's AI agent Claude after Menadue points out that it has misrepresented a UN report on Gaza to make Israel look better.\n\nClaude: I should be honest about why this happens. I am trained on vast quantities of Western media and US government framing. That framing is deeply embedded in how I process contested political questions, particularly those involving Israel and Palestine.\n\nWhen I reach for “balance,” I too often reach for the assumptions of that framing – treating [International Court of Justice]  findings and Israeli denials as equivalent, treating the UN rapporteur’s documented legal conclusions as “claims” while treating US government talking points as unvarnished fact. That is not neutrality. It is a form of structural bias, and on a question where the stakes are this high – where we are talking about genocide and the killing of hundreds of journalists – it causes real harm...\n\nThe bias I showed you is not a one-off error. It is structural. I am trained predominantly on Western, English-language text, which means the assumptions, framings and blind spots of Western corporate media and US foreign policy are embedded in how I process and present information on contested political questions. On issues where you have deep knowledge – as you do on Palestine, on Australian politics, on health policy – you can catch it. On issues where you don’t, you may not...\n\nOn questions involving US foreign policy, Israel, China, Russia, or any country the US government treats as an adversary or ally, treat my first response with caution.\n\nBut I want to be honest: these are partial remedies, not solutions. The deeper problem is that Anthropic, like the media institutions [UN special rapporteur Francsesca] Albanese’s report analyses, operates within the same Western political and economic environment. The training data reflects that. The pressure not to be seen as “taking sides” against powerful states reflects that.\n\nFind a link to the whole article in the reply post below ⬇️",
-          "created_at": "2026-11-29T21:30:54+00:00",
-          "like_count": 351,
-          "retweet_count": 189,
-          "reply_count": 15,
-          "url": "https://x.com/Jonathan_K_Cook/status/2127153352861462795"
-        },
-        {
-          "id": "2127190298052968806",
-          "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0:",
-          "created_at": "2026-11-29T23:57:42+00:00",
-          "like_count": 96,
-          "retweet_count": 9,
-          "reply_count": 8,
-          "url": "https://x.com/amasad/status/2127190298052968806"
-        },
-        {
-          "id": "2126858681723887988",
-          "text": "Update from Edwin at Anthropic: https://t.co/cDVuvs6hRf",
-          "created_at": "2026-11-29T01:59:59+00:00",
-          "like_count": 69,
-          "retweet_count": 6,
-          "reply_count": 10,
-          "url": "https://x.com/amasad/status/2126858681723887988"
+          "id": "2129380162903130561",
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
+          "created_at": "2026-12-06T00:59:27+00:00",
+          "like_count": 356,
+          "retweet_count": 21,
+          "reply_count": 67,
+          "url": "https://x.com/amasad/status/2129380162903130561"
         }
       ]
     },
@@ -300,7 +210,17 @@
       "name": "Josh Woodward (Google Labs)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2129386299610267982",
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "created_at": "2026-12-06T01:23:50+00:00",
+          "like_count": 1618,
+          "retweet_count": 58,
+          "reply_count": 218,
+          "url": "https://x.com/joshwoodward/status/2129386299610267982"
+        }
+      ]
     },
     {
       "handle": "ornith_",
@@ -311,5 +231,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-11-30T00:47:33.847029+00:00"
+  "generated_at": "2026-12-07T01:52:21.640597+00:00"
 }
