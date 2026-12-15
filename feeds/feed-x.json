@@ -14,13 +14,31 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2129719320594812968",
-          "text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
-          "created_at": "2026-12-06T23:27:08+00:00",
-          "like_count": 77,
-          "retweet_count": 3,
-          "reply_count": 72,
-          "url": "https://x.com/swyx/status/2129719320594812968"
+          "id": "2132541663084249478",
+          "text": "the sheer marketing value of the openai swat team @trq212 and @thsottiaux converting @xQc  from fable to astra over this weekend will be measured in at least the hundreds of millions of dollars. he has no priors about anything and doesn't give two shits about benchmarks so its all about unblocking him at every critical juncture\n\nnow... who's gonna show him neon, cerebras and DevinForGaming 🤔",
+          "created_at": "2026-12-14T18:22:07+00:00",
+          "like_count": 241,
+          "retweet_count": 7,
+          "reply_count": 31,
+          "url": "https://x.com/swyx/status/2132541663084249478"
+        },
+        {
+          "id": "2132643502832169199",
+          "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c",
+          "created_at": "2026-12-15T01:06:48+00:00",
+          "like_count": 38,
+          "retweet_count": 1,
+          "reply_count": 17,
+          "url": "https://x.com/swyx/status/2132643502832169199"
+        },
+        {
+          "id": "2132545868507361415",
+          "text": "@trq212 @thsottiaux @xQc anthropic fires back https://t.co/NMF1ZYAMlu",
+          "created_at": "2026-12-14T18:38:50+00:00",
+          "like_count": 7,
+          "retweet_count": 0,
+          "reply_count": 1,
+          "url": "https://x.com/swyx/status/2132545868507361415"
         }
       ]
     },
@@ -50,17 +68,7 @@
       "name": "Sam Altman",
       "domain": "ai",
       "tier": "exec",
-      "tweets": [
-        {
-          "id": "2129286759980941733",
-          "text": "Very much appreciate this from Anthropic!",
-          "created_at": "2026-12-05T18:48:18+00:00",
-          "like_count": 15366,
-          "retweet_count": 561,
-          "reply_count": 638,
-          "url": "https://x.com/sama/status/2129286759980941733"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "DarioAmodei",
@@ -74,7 +82,17 @@
       "name": "Demis Hassabis (Google DeepMind)",
       "domain": "ai",
       "tier": "exec",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2132537798754267231",
+          "text": "Big step towards the vision of a universal assistant! The new @GeminiApp agent handles errands in the background across your apps &amp; web in one ongoing thread - and Gemini Live can now take action on what you see &amp; talk about. Rolling out at https://t.co/VceSsBFjnF - enjoy!",
+          "created_at": "2026-12-14T18:06:46+00:00",
+          "like_count": 1757,
+          "retweet_count": 127,
+          "reply_count": 104,
+          "url": "https://x.com/demishassabis/status/2132537798754267231"
+        }
+      ]
     },
     {
       "handle": "jietang",
@@ -90,13 +108,13 @@
       "tier": "infra",
       "tweets": [
         {
-          "id": "2129245725938643287",
-          "text": "We gave ourselves one hour to explore NVIDIA GTC in D.C.\n\nHere’s how that went. 🤖☕ https://t.co/opkGFx0Hg5",
-          "created_at": "2026-12-05T16:05:15+00:00",
-          "like_count": 252,
-          "retweet_count": 34,
-          "reply_count": 114,
-          "url": "https://x.com/nvidia/status/2129245725938643287"
+          "id": "2132611689598042429",
+          "text": "AI models keep getting better. How do you make them better at the work your team actually does?\n\nTeams are adapting open models for tasks like searching company documents, reviewing code, and researching legal cases, with improvements in accuracy, response times, and cost.\n\nIn the latest NVIDIA Nemotron Labs, we look at six ways teams are adapting open models to their work.\n\nRead more: https://t.co/SigSoNDR7S",
+          "created_at": "2026-12-14T23:00:23+00:00",
+          "like_count": 143,
+          "retweet_count": 19,
+          "reply_count": 21,
+          "url": "https://x.com/nvidia/status/2132611689598042429"
         }
       ]
     },
@@ -133,7 +151,17 @@
       "name": "Alex Albert (Anthropic)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2132636504531046574",
+          "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
+          "created_at": "2026-12-15T00:38:59+00:00",
+          "like_count": 37,
+          "retweet_count": 2,
+          "reply_count": 11,
+          "url": "https://x.com/alexalbert__/status/2132636504531046574"
+        }
+      ]
     },
     {
       "handle": "rauchg",
@@ -142,49 +170,31 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2129643931940147708",
-          "text": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
-          "created_at": "2026-12-06T18:27:34+00:00",
-          "like_count": 3334,
-          "retweet_count": 236,
-          "reply_count": 337,
-          "url": "https://x.com/rauchg/status/2129643931940147708"
+          "id": "2132615010811851148",
+          "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
+          "created_at": "2026-12-14T23:13:35+00:00",
+          "like_count": 997,
+          "retweet_count": 100,
+          "reply_count": 103,
+          "url": "https://x.com/rauchg/status/2132615010811851148"
         },
         {
-          "id": "2129347953827668189",
-          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
-          "created_at": "2026-12-05T22:51:28+00:00",
-          "like_count": 1910,
-          "retweet_count": 34,
-          "reply_count": 139,
-          "url": "https://x.com/rauchg/status/2129347953827668189"
-        },
-        {
-          "id": "2129406860239520128",
-          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
-          "created_at": "2026-12-06T02:45:32+00:00",
-          "like_count": 478,
-          "retweet_count": 14,
-          "reply_count": 148,
-          "url": "https://x.com/rauchg/status/2129406860239520128"
-        },
-        {
-          "id": "2129681590657888542",
-          "text": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
-          "created_at": "2026-12-06T20:57:13+00:00",
-          "like_count": 350,
-          "retweet_count": 12,
-          "reply_count": 97,
-          "url": "https://x.com/rauchg/status/2129681590657888542"
-        },
-        {
-          "id": "2129346640561725879",
-          "text": "@steipete Possible != fast/safe/auditable\n\nModels need to also get better at making themselves more efficient (which will happen)",
-          "created_at": "2026-12-05T22:46:15+00:00",
-          "like_count": 104,
+          "id": "2132203979249774994",
+          "text": "@AnkaHeChen @IzzyOzen @nvidia Curious what motion reproes it https://t.co/edjeD59z1o",
+          "created_at": "2026-12-13T20:00:17+00:00",
+          "like_count": 0,
           "retweet_count": 0,
-          "reply_count": 5,
-          "url": "https://x.com/rauchg/status/2129346640561725879"
+          "reply_count": 1,
+          "url": "https://x.com/rauchg/status/2132203979249774994"
+        },
+        {
+          "id": "2132202686380728521",
+          "text": "@AnkaHeChen @IzzyOzen @nvidia Android? Can’t repro on iPhone Duo",
+          "created_at": "2026-12-13T19:55:09+00:00",
+          "like_count": 0,
+          "retweet_count": 0,
+          "reply_count": 1,
+          "url": "https://x.com/rauchg/status/2132202686380728521"
         }
       ]
     },
@@ -195,13 +205,13 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2129380162903130561",
-          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
-          "created_at": "2026-12-06T00:59:27+00:00",
-          "like_count": 356,
-          "retweet_count": 21,
-          "reply_count": 67,
-          "url": "https://x.com/amasad/status/2129380162903130561"
+          "id": "2132195021084610570",
+          "text": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible.\n\nAI is changing software economics, ultimately tilting the balance of power toward cyber defenders.\n\nI wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
+          "created_at": "2026-12-13T19:24:41+00:00",
+          "like_count": 256,
+          "retweet_count": 29,
+          "reply_count": 85,
+          "url": "https://x.com/amasad/status/2132195021084610570"
         }
       ]
     },
@@ -210,17 +220,7 @@
       "name": "Josh Woodward (Google Labs)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": [
-        {
-          "id": "2129386299610267982",
-          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
-          "created_at": "2026-12-06T01:23:50+00:00",
-          "like_count": 1618,
-          "retweet_count": 58,
-          "reply_count": 218,
-          "url": "https://x.com/joshwoodward/status/2129386299610267982"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "ornith_",
@@ -231,5 +231,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-07T01:52:21.640597+00:00"
+  "generated_at": "2026-12-15T01:49:26.261545+00:00"
 }
