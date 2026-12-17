@@ -14,31 +14,13 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2132541663084249478",
-          "text": "the sheer marketing value of the openai swat team @trq212 and @thsottiaux converting @xQc  from fable to astra over this weekend will be measured in at least the hundreds of millions of dollars. he has no priors about anything and doesn't give two shits about benchmarks so its all about unblocking him at every critical juncture\n\nnow... who's gonna show him neon, cerebras and DevinForGaming 🤔",
-          "created_at": "2026-12-14T18:22:07+00:00",
-          "like_count": 241,
-          "retweet_count": 7,
-          "reply_count": 31,
-          "url": "https://x.com/swyx/status/2132541663084249478"
-        },
-        {
-          "id": "2132643502832169199",
-          "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c",
-          "created_at": "2026-12-15T01:06:48+00:00",
-          "like_count": 38,
-          "retweet_count": 1,
-          "reply_count": 17,
-          "url": "https://x.com/swyx/status/2132643502832169199"
-        },
-        {
-          "id": "2132545868507361415",
-          "text": "@trq212 @thsottiaux @xQc anthropic fires back https://t.co/NMF1ZYAMlu",
-          "created_at": "2026-12-14T18:38:50+00:00",
-          "like_count": 7,
+          "id": "2133377176154284139",
+          "text": "@threepointone ide : ade :: browser : personal agents",
+          "created_at": "2026-12-17T01:42:09+00:00",
+          "like_count": 2,
           "retweet_count": 0,
-          "reply_count": 1,
-          "url": "https://x.com/swyx/status/2132545868507361415"
+          "reply_count": 2,
+          "url": "https://x.com/swyx/status/2133377176154284139"
         }
       ]
     },
@@ -47,7 +29,44 @@
       "name": "Dylan Patel (SemiAnalysis)",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2133012155352162602",
+          "text": "@pennycheck @SemiAnalysis_ We have never been paid to create narrative or post anything. We post our own opinion which is why in 2023 even when we were the firstto say Nvidia was gonna beat like crazy and grow massively, we also said that there were GPUs being smuggled to China, and how CUDA moat is dying",
+          "created_at": "2026-12-16T01:31:41+00:00",
+          "like_count": 64,
+          "retweet_count": 1,
+          "reply_count": 5,
+          "url": "https://x.com/dylan522p/status/2133012155352162602"
+        },
+        {
+          "id": "2133022633033945198",
+          "text": "We have 14 data models and report streams covering from Wafer Fabrication Equipment to Foundry to Accelerators to Networking and Optical Equipment to Datacenters to Industrial Equipment to Energy to Tokenomics.\nWe also offer the SemiAnalysis Teardown Engineering and Evaluation Lab where we provide reverse engineering services.\nOf the 10 largest companies in the world only Saudi Aramco isn't a customer of these products.\nThese services are the vast majority of our revenue. We do provide consulting services which is a large and growing segment.\nWe have never provided any consulting services to Nvidia. \nhttps://t.co/BKlxo5Yw3M\nhttps://t.co/3bg9avi62h",
+          "created_at": "2026-12-16T02:13:20+00:00",
+          "like_count": 18,
+          "retweet_count": 2,
+          "reply_count": 3,
+          "url": "https://x.com/dylan522p/status/2133022633033945198"
+        },
+        {
+          "id": "2133092222522564775",
+          "text": "Every company in the top 10 largest companies in the world except Saudi aramco pays for our data models and report streams.\nI specifically detailed the services because you asked what services were provided.\nWe have over 400 customers of these datasets and report streams.\nNvidia does pay other analysts for positive coverage.\nIt's pretty obvious which ones do that. You can see how they react to any Nvidia news about export controls or competing chips.\nIt's pretty obvious we arent that, just ask AI for positive and negative coverage and statements from us about Nvidia in each year or month increment and we are truth seeking and honest.",
+          "created_at": "2026-12-16T06:49:51+00:00",
+          "like_count": 9,
+          "retweet_count": 0,
+          "reply_count": 2,
+          "url": "https://x.com/dylan522p/status/2133092222522564775"
+        },
+        {
+          "id": "2133114495824527754",
+          "text": "@pennycheck @grok @SemiAnalysis_ Saying ban chip sales to china but allowing remote access rental is not what Nvidia wants.\nIt's what I think is best for America \nWe literally broke the story about H20 and B30A and said Nvidia was circumventing with those\nAre you being intentionally obtuse?",
+          "created_at": "2026-12-16T08:18:21+00:00",
+          "like_count": 5,
+          "retweet_count": 0,
+          "reply_count": 1,
+          "url": "https://x.com/dylan522p/status/2133114495824527754"
+        }
+      ]
     },
     {
       "handle": "leopoldasch",
@@ -68,7 +87,35 @@
       "name": "Sam Altman",
       "domain": "ai",
       "tier": "exec",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2133338112294302061",
+          "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+          "created_at": "2026-12-16T23:06:56+00:00",
+          "like_count": 11775,
+          "retweet_count": 418,
+          "reply_count": 1016,
+          "url": "https://x.com/sama/status/2133338112294302061"
+        },
+        {
+          "id": "2132863679729144211",
+          "text": "Come for the math updates, stay for Dan's adjective choices",
+          "created_at": "2026-12-15T15:41:42+00:00",
+          "like_count": 6239,
+          "retweet_count": 183,
+          "reply_count": 526,
+          "url": "https://x.com/sama/status/2132863679729144211"
+        },
+        {
+          "id": "2133009933968740546",
+          "text": "@saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
+          "created_at": "2026-12-16T01:22:52+00:00",
+          "like_count": 5119,
+          "retweet_count": 222,
+          "reply_count": 254,
+          "url": "https://x.com/sama/status/2133009933968740546"
+        }
+      ]
     },
     {
       "handle": "DarioAmodei",
@@ -84,13 +131,13 @@
       "tier": "exec",
       "tweets": [
         {
-          "id": "2132537798754267231",
-          "text": "Big step towards the vision of a universal assistant! The new @GeminiApp agent handles errands in the background across your apps &amp; web in one ongoing thread - and Gemini Live can now take action on what you see &amp; talk about. Rolling out at https://t.co/VceSsBFjnF - enjoy!",
-          "created_at": "2026-12-14T18:06:46+00:00",
-          "like_count": 1757,
-          "retweet_count": 127,
-          "reply_count": 104,
-          "url": "https://x.com/demishassabis/status/2132537798754267231"
+          "id": "2133243450736730354",
+          "text": "Cyber defence is an urgent priority. Gemini Titanium brings frontier cyber defence to approved partners via our Fairwind Beacon program - helping safeguard vital systems and stay ahead of rapidly evolving threats. More info: https://t.co/EtKv5zbwKA",
+          "created_at": "2026-12-16T16:50:47+00:00",
+          "like_count": 2076,
+          "retweet_count": 156,
+          "reply_count": 102,
+          "url": "https://x.com/demishassabis/status/2133243450736730354"
         }
       ]
     },
@@ -108,13 +155,13 @@
       "tier": "infra",
       "tweets": [
         {
-          "id": "2132611689598042429",
-          "text": "AI models keep getting better. How do you make them better at the work your team actually does?\n\nTeams are adapting open models for tasks like searching company documents, reviewing code, and researching legal cases, with improvements in accuracy, response times, and cost.\n\nIn the latest NVIDIA Nemotron Labs, we look at six ways teams are adapting open models to their work.\n\nRead more: https://t.co/SigSoNDR7S",
-          "created_at": "2026-12-14T23:00:23+00:00",
-          "like_count": 143,
-          "retweet_count": 19,
-          "reply_count": 21,
-          "url": "https://x.com/nvidia/status/2132611689598042429"
+          "id": "2132871032969023535",
+          "text": "AI models keep getting better. How do you make them better at the work your team actually does?\n\nTeams are adapting open models for tasks like searching company documents, reviewing code, and researching legal cases, with improvements in accuracy, response times, and cost.\n\nIn the latest NVIDIA Nemotron Labs, we look at six ways teams are adapting open models to their work.\n\nTake a look: https://t.co/QLqH6kf1Th",
+          "created_at": "2026-12-15T16:10:55+00:00",
+          "like_count": 457,
+          "retweet_count": 60,
+          "reply_count": 97,
+          "url": "https://x.com/nvidia/status/2132871032969023535"
         }
       ]
     },
@@ -137,7 +184,17 @@
       "name": "Boris Cherny (Claude Code)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2133385146942529738",
+          "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+          "created_at": "2026-12-17T02:13:50+00:00",
+          "like_count": 3886,
+          "retweet_count": 207,
+          "reply_count": 307,
+          "url": "https://x.com/bcherny/status/2133385146942529738"
+        }
+      ]
     },
     {
       "handle": "_catwu",
@@ -151,17 +208,7 @@
       "name": "Alex Albert (Anthropic)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": [
-        {
-          "id": "2132636504531046574",
-          "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
-          "created_at": "2026-12-15T00:38:59+00:00",
-          "like_count": 37,
-          "retweet_count": 2,
-          "reply_count": 11,
-          "url": "https://x.com/alexalbert__/status/2132636504531046574"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "rauchg",
@@ -170,31 +217,13 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2132615010811851148",
-          "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
-          "created_at": "2026-12-14T23:13:35+00:00",
-          "like_count": 997,
-          "retweet_count": 100,
-          "reply_count": 103,
-          "url": "https://x.com/rauchg/status/2132615010811851148"
-        },
-        {
-          "id": "2132203979249774994",
-          "text": "@AnkaHeChen @IzzyOzen @nvidia Curious what motion reproes it https://t.co/edjeD59z1o",
-          "created_at": "2026-12-13T20:00:17+00:00",
-          "like_count": 0,
-          "retweet_count": 0,
-          "reply_count": 1,
-          "url": "https://x.com/rauchg/status/2132203979249774994"
-        },
-        {
-          "id": "2132202686380728521",
-          "text": "@AnkaHeChen @IzzyOzen @nvidia Android? Can’t repro on iPhone Duo",
-          "created_at": "2026-12-13T19:55:09+00:00",
-          "like_count": 0,
-          "retweet_count": 0,
-          "reply_count": 1,
-          "url": "https://x.com/rauchg/status/2132202686380728521"
+          "id": "2133315860152631532",
+          "text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility",
+          "created_at": "2026-12-16T21:38:30+00:00",
+          "like_count": 168,
+          "retweet_count": 4,
+          "reply_count": 37,
+          "url": "https://x.com/rauchg/status/2133315860152631532"
         }
       ]
     },
@@ -205,13 +234,13 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2132195021084610570",
-          "text": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible.\n\nAI is changing software economics, ultimately tilting the balance of power toward cyber defenders.\n\nI wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
-          "created_at": "2026-12-13T19:24:41+00:00",
-          "like_count": 256,
-          "retweet_count": 29,
-          "reply_count": 85,
-          "url": "https://x.com/amasad/status/2132195021084610570"
+          "id": "2133238550019653859",
+          "text": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+          "created_at": "2026-12-16T16:31:18+00:00",
+          "like_count": 173,
+          "retweet_count": 16,
+          "reply_count": 51,
+          "url": "https://x.com/amasad/status/2133238550019653859"
         }
       ]
     },
@@ -220,7 +249,35 @@
       "name": "Josh Woodward (Google Labs)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2133241072449110220",
+          "text": "🎉 New: Gemini for Windows updates\n\n- mini chat (Alt+G): pull up the lightweight floating chat window\n- window sharing: share an open window with Gemini\n- connect local folders (except UK, EEA, Switzerland, Nigeria for now - working hard to enable soon)\n\nWhat else would be great on the Windows app for you?\n\nGet the app at https://t.co/ZBaG9pp7dV",
+          "created_at": "2026-12-16T16:41:20+00:00",
+          "like_count": 1040,
+          "retweet_count": 61,
+          "reply_count": 157,
+          "url": "https://x.com/joshwoodward/status/2133241072449110220"
+        },
+        {
+          "id": "2133241778568577363",
+          "text": "🎉 New and free: Gemini for Mac updates\n\n- free computer use in US, India, Japan, and Korea\n- connectors for Apple Mail, Notes, Reminders, Calendar, and Messages in US\n- live Google Docs and Sheets editing globally\n- side-by-side previews of generated files globally\n\nWe’ll keep expanding to more countries, just wanted to get this out before the holidays! Enjoy!\n\nGet the app at https://t.co/ZBaG9pp7dV",
+          "created_at": "2026-12-16T16:44:08+00:00",
+          "like_count": 556,
+          "retweet_count": 38,
+          "reply_count": 61,
+          "url": "https://x.com/joshwoodward/status/2133241778568577363"
+        },
+        {
+          "id": "2133062418431656319",
+          "text": "@realJamesMather Home screen widget is a good idea\n\nFor a % of people, we're testing a Setting where you can set the agent as your default - do you see it?",
+          "created_at": "2026-12-16T04:51:25+00:00",
+          "like_count": 6,
+          "retweet_count": 0,
+          "reply_count": 2,
+          "url": "https://x.com/joshwoodward/status/2133062418431656319"
+        }
+      ]
     },
     {
       "handle": "ornith_",
@@ -231,5 +288,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-15T01:49:26.261545+00:00"
+  "generated_at": "2026-12-17T04:52:45.312433+00:00"
 }
